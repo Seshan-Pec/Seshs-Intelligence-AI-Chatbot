@@ -49,6 +49,8 @@ This project uses the Google Gemini API.
 
 - **Google Colab Notebook:** [Open in Google Colab](https://colab.research.google.com/drive/1Y0t2MWDi2caqTEjra_mAkA6-JPmB5Sox?usp=sharing)
 - **GitHub Repository:** [Sesh's Intelligence AI Chatbot](https://github.com/Seshan-Pec/Seshs-Intelligence-AI-Chatbot)
+- **Live Demo:** [Try Sesh's Intelligence](https://26211f969def9e3e27.gradio.live/)
+
 
 
 ## Developer
