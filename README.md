@@ -44,10 +44,6 @@ Seshs-Intelligence-AI-Chatbot/
 
 This project uses the Google Gemini API.
 
-Get an API key from [Google AI Studio](https://aistudio.google.com/).
-
-Never publish your API key or commit it to GitHub.
-
 ## Developer
 
 **R Seshan**
