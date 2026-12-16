@@ -44,6 +44,13 @@ Seshs-Intelligence-AI-Chatbot/
 
 This project uses the Google Gemini API.
 
+
+## Project Links
+
+- **Google Colab Notebook:** [Open in Google Colab](https://colab.research.google.com/drive/1Y0t2MWDi2caqTEjra_mAkA6-JPmB5Sox?usp=sharing)
+- **GitHub Repository:** [Sesh's Intelligence AI Chatbot](https://github.com/Seshan-Pec/Seshs-Intelligence-AI-Chatbot)
+
+
 ## Developer
 
 **R Seshan**
